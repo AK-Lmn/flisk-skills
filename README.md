@@ -128,3 +128,5 @@ See [SPEC.md](SPEC.md) for the design.
 ## License
 
 MIT; see [`LICENSE`](LICENSE).
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for setup and verification.
